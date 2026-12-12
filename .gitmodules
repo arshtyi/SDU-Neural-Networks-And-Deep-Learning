@@ -2,3 +2,7 @@
 	path = lab/TriNDet
 	url = git@github.com:arshtyi/TriNDet.git
 	branch = main
+[submodule "exam/ezexam"]
+	path = exam/ezexam
+	url = git@github.com:gbchu/ezexam.git
+	branch = main
